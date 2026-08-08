@@ -1,10 +1,13 @@
+using Login.Application.Contracts;
 using Login.Persistence.Context;
+using Login.Persistence.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 var conexion = builder.Configuration.GetConnectionString("LoginDb");
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(conexion));
+builder.Services.AddScoped<IRoleService, RoleService>();
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
