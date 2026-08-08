@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Configuración local y secretos
+appsettings.Development.json
+appsettings.*.local.json
+
+# Pruebas y cobertura
+TestResults/
+coverage/
+coverage.xml
+*.trx
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
